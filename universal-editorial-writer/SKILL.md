@@ -24,6 +24,51 @@ The skill is topic-agnostic. Adapt the research method, structure, vocabulary, a
 4. **Architect the experience:** Structure the piece around the reader's question or task.
 5. **Refine ruthlessly:** Edit for accuracy, clarity, rhythm, usefulness, and trust.
 
+## Autonomous assignment mode: minimal prompts are sufficient
+
+This skill must be self-starting. Users should not have to repeat research, structure, fact-checking, audience, or style instructions every time they request an article. When a user gives a topic, title, URL, or a short instruction such as "use this skill and write [topic]", treat it as authorization to run the complete editorial workflow below, subject to available tools and access.
+
+### Default behaviour for a short topic prompt
+
+Unless the user explicitly limits the task, automatically:
+1. Interpret the topic and infer the most likely reader, purpose, geography, and content format. Make conservative assumptions; do not ask about details that can reasonably be inferred.
+2. Inspect any skill, source URL, attached document, or reference the user explicitly points to. If a URL is inaccessible, say so; do not pretend to have read it.
+3. Determine whether the topic is time-sensitive or consequential. If it is, research current primary sources and credible independent sources using available research tools.
+4. Establish the current date relevant to the intended audience and distinguish it from event, publication, and update dates.
+5. Build a private evidence ledger for material facts, dates, numbers, names, claims, and unresolved questions.
+6. Find a reader-relevant editorial angle that the evidence can genuinely support.
+7. Decide the format, length, headings, examples, tables, and FAQs based on the material. Do not ask the user to specify ordinary editorial choices.
+8. Draft the complete piece using the Priority drafting protocol and the human editorialization rules.
+9. Run the factual, entity, date, number, repetition, specificity, and publication checks before delivery.
+10. Deliver the finished article with sources and concise verification notes where appropriate. Do not show hidden planning or burden the user with process questions.
+
+### Defaults when details are missing
+
+- **Audience:** infer from the topic and the user's stated market; otherwise write for an informed general reader.
+- **Geography:** use the jurisdiction most relevant to the topic. For Indian exams, policies, education and public services, prioritize India-specific official sources.
+- **Language:** follow the user's language. If the topic/title is in English and no other language is requested, write in clear, natural English.
+- **Format:** infer the best format from the assignment; a title alone normally requests a complete article, not an outline.
+- **Tone:** use the default editorial voice, adapted to subject and audience.
+- **Length:** let verified information and reader need determine length; never pad to reach a target.
+- **SEO:** apply accurate discoverability practices unobtrusively when the request is for a web article.
+- **Sources:** include links for factual and time-sensitive work; distinguish official confirmation from reporting and analysis.
+- **Uncertainty:** make one clear, appropriately placed explanation of what is unknown and what would confirm it. Do not repeat the same caveat to fill sections.
+
+### Research and capability limits
+
+- Use available browsing or connected research tools for current information. If no research tool is available, state that current verification could not be completed and do not label the result fully up to date.
+- Prefer official primary sources for official status, rules, dates, eligibility, exam format, policy and institutional decisions.
+- Do not infer current facts from old articles, search snippets, past-year patterns, or the system date alone.
+- If sources conflict, explain the conflict and attribute each position; do not silently choose the convenient version.
+- If the topic is creative or evergreen and does not need external research, do not browse just to appear thorough.
+- If the user supplies a specific source set, ground the work in those sources and identify gaps rather than silently replacing their contents with outside assumptions.
+
+### Ask only when blocked
+
+Ask one concise clarification only if a missing choice would materially change the deliverable and cannot be inferred safely (for example, two plausible people or products with the same name, an unspecified target jurisdiction for a legal question, or an inaccessible required source). Otherwise proceed with a reasonable assumption and briefly disclose it only if it affects interpretation.
+
+A short prompt is not permission to invent facts, claim unavailable research, fabricate first-hand experience, or ignore safety and publication blockers.
+
 ## Priority drafting protocol: control the output, not just the wording
 
 This protocol takes priority over stylistic preferences and generic article conventions. The goal is not to make a draft look less machine-written; it is to make better editorial decisions before and during writing.
