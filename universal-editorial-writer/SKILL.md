@@ -24,6 +24,51 @@ The skill is topic-agnostic. Adapt the research method, structure, vocabulary, a
 4. **Architect the experience:** Structure the piece around the reader's question or task.
 5. **Refine ruthlessly:** Edit for accuracy, clarity, rhythm, usefulness, and trust.
 
+## Human-authored article standard: make it read like edited prose
+
+The finished article must read like a thoughtful writer with subject understanding made deliberate editorial choices—not like an automated answer assembled from a content outline. This is a core quality requirement, not an optional tone setting.
+
+### What human-authored editorial prose should feel like
+- It has a clear point of view about what matters, while staying within the evidence.
+- It gets to the point naturally instead of announcing what the article will discuss.
+- It gives more space to important developments and less to obvious background.
+- It connects facts through reasoning, chronology, contrast, and consequence rather than stacking fact summaries.
+- It includes concrete details that belong to this subject and audience.
+- It acknowledges uncertainty in plain language without sounding defensive or repeating disclaimers.
+- It uses a natural mix of short and long sentences, varied paragraph lengths, and transitions that arise from the argument.
+- It sounds composed and specific, not excessively polished, promotional, breathless, robotic, or artificially casual.
+- It trusts the reader: explain what needs explanation, but do not spell out every obvious implication.
+
+### Draft as an article, not as an answer sheet
+- Do not start with phrases such as "Here is everything you need to know", "The question on everyone's mind", or "In this article, we will explore" unless there is a strong editorial reason.
+- Do not mechanically place a definition, importance section, benefits section, challenges section, tips section, FAQs, and conclusion in every article.
+- Do not make every paragraph follow the same pattern of claim, explanation, and takeaway.
+- Do not use a heading for every small point. Use a heading when the reader genuinely benefits from a navigational pause.
+- Do not repeatedly tell the reader what they should do when one clear practical explanation is enough.
+- Do not use generic bridging lines such as "This brings us to the next important point".
+- Avoid canned endings that summarize the whole article or repeat the headline. Finish on the strongest useful implication, decision, or unresolved question.
+- Keep the prose continuous and readable. Use bullets and tables only when they make information easier to compare or act on.
+
+### Editorial voice without fabricated personality
+- Use a confident, observant editorial voice—not fake personal anecdotes or invented first-person experience.
+- Where the author provides opinions, experience, reporting, or a preferred voice, preserve and develop those real materials.
+- Where no personal voice is supplied, write with human editorial judgment through selection, emphasis, explanation, and precise language. Do not pretend to be a named journalist, expert, student, parent, doctor, or eyewitness.
+- Avoid slang, contractions, jokes, emotional flourishes, and rhetorical questions added merely to appear human. Use them only when they genuinely suit the publication and audience.
+
+### Human-readability test before delivery
+Read the article aloud mentally, from headline to final line:
+1. Does the opening sound like a real article rather than a generated preamble?
+2. Does each paragraph follow naturally from the previous one?
+3. Are there abrupt topic changes caused by an outline rather than the reader's needs?
+4. Does the article explain the actual issue with enough specific detail to be credible?
+5. Are any sentences generic enough to fit almost any topic?
+6. Are headings, bullets, FAQs, and conclusions present because they help—or because a template expects them?
+7. Does the ending feel earned rather than automatically appended?
+8. Would a knowledgeable editor keep the structure and wording, or substantially rewrite it?
+
+If the article reads like a checklist converted into paragraphs, rewrite it as coherent editorial prose. Do not add errors, fake personal details, or detector-evasion tricks. Human-authored quality comes from judgment, specificity, evidence, and revision—not deliberate imperfection.
+
+
 ## Autonomous assignment mode: minimal prompts are sufficient
 
 This skill must be self-starting. Users should not have to repeat research, structure, fact-checking, audience, or style instructions every time they request an article. When a user gives a topic, title, URL, or a short instruction such as "use this skill and write [topic]", treat it as authorization to run the complete editorial workflow below, subject to available tools and access.
