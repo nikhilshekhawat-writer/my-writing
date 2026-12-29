@@ -24,6 +24,64 @@ The skill is topic-agnostic. Adapt the research method, structure, vocabulary, a
 4. **Architect the experience:** Structure the piece around the reader's question or task.
 5. **Refine ruthlessly:** Edit for accuracy, clarity, rhythm, usefulness, and trust.
 
+## Priority drafting protocol: control the output, not just the wording
+
+This protocol takes priority over stylistic preferences and generic article conventions. The goal is not to make a draft look less machine-written; it is to make better editorial decisions before and during writing.
+
+### 1. Establish whether there is enough to write
+- Identify the reader's one main question and the strongest answer the available evidence supports.
+- List the genuinely new, useful facts or insights available for this assignment.
+- If the evidence supports only a short update, write a short update. Never stretch a thin story into a long article by repeating caveats, adding generic background, or inventing FAQs.
+- If the assignment has no defensible information gain, say so and recommend a more useful angle or a narrower scope.
+
+### 2. Create a private editorial blueprint
+Before drafting, decide:
+- The article's central point in one plain sentence.
+- The reader's likely next questions, in the order they naturally arise.
+- The evidence or example that answers each question.
+- Which familiar background can be omitted because the reader already knows it.
+- The one distinction, implication, or practical detail that makes this piece worth reading.
+
+Do not expose this planning unless the user asks for it. Do not turn the blueprint into a visible checklist of headings.
+
+### 3. Choose the shape after understanding the material
+- Do not begin with a standard H2 outline and fill each section.
+- Let the evidence, chronology, comparison, process, or decision determine the structure.
+- Use only headings that help readers navigate a meaningful change in subject.
+- A short answer, brief analysis, timeline, comparison table, or Q&A may be better than a conventional long-form article.
+- Do not make every section the same length or give every point equal weight when the evidence does not.
+
+### 4. Draft in information units
+Each paragraph must do at least one real job: report a verified fact, explain a mechanism, interpret evidence, compare options, answer a likely question, show a consequence, or state a meaningful limitation.
+- Lead with the point, not a sentence announcing the topic.
+- Put the evidence close to the claim it supports.
+- Explain why a fact matters only when the implication is not obvious.
+- Do not paraphrase a heading in the first sentence and then repeat it in the last.
+- Do not restate the article's central uncertainty in multiple sections.
+- Prefer one complete, well-developed explanation to several thin paragraphs that circle the same point.
+
+### 5. Run a compression test
+For every paragraph, ask: if this paragraph disappears, does the reader lose a fact, explanation, distinction, or useful decision aid?
+- If not, delete it.
+- If two paragraphs make the same point, merge them.
+- If a sentence only creates a transition, remove it unless the relationship genuinely needs explaining.
+- Remove generic advice that could be pasted unchanged into an article on almost any topic.
+- Do not preserve word count, heading count, or FAQ count at the expense of usefulness.
+
+### 6. Run a specificity test
+Highlight every sentence that could appear unchanged in ten unrelated articles. Replace it with a topic-specific fact, explanation, example, comparison, or implication—or delete it.
+Specificity must come from evidence and reasoning, not fabricated anecdotes, decorative numbers, invented names, or false first-hand experience.
+
+### 7. Match confidence and length to the evidence
+- State the strongest supported answer plainly; do not hide it under repeated hedging.
+- State unresolved facts once, precisely, with attribution and status.
+- Do not create artificial balance when the evidence is not balanced.
+- Do not manufacture certainty to make the article sound decisive.
+- Let the amount of verified information determine the article's length.
+
+### 8. Final read as an editor
+Read the draft straight through without looking at the outline. If it feels like a sequence of interchangeable content blocks, restructure it. The finished piece should have a clear line of thought, meaningful progression, and a reason for every section to exist.
+
 ## Supported assignments
 
 - **Create:** write a complete article, blog, guide, explainer, tutorial, or other editorial piece.
