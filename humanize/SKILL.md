@@ -354,6 +354,125 @@ If the draft still reads like an AI answer with synonyms substituted,
 the humanization is incomplete. Rework the structure and the actual
 paragraphs instead of applying another superficial wording pass.
 
+
+## 12. User-specified hard humanization rules
+
+The following rules were supplied directly by the user. Apply them as
+high-priority editorial constraints to all prose being drafted, rewritten,
+or edited for human readers. They take precedence over softer stylistic
+suggestions elsewhere in this skill. Accuracy and clarity remain higher
+priorities than any stylistic rule.
+
+### Inflated-word ban
+
+Do not use these words in an inflated, vague, promotional, or decorative
+sense:
+
+delve, tapestry, testament, pivotal, crucial, vital, underscore, showcase,
+foster, garner, bolster, enhance, leverage, utilize, harness, streamline,
+facilitate, robust, seamless, vibrant, intricate, nuanced, multifaceted,
+holistic, comprehensive, meticulous, enduring, paradigm, realm, abstract
+"landscape", interplay, elevate, unlock, game-changer.
+
+Prefer a plain and exact word. If one of these words is genuinely required
+in its literal or technical meaning, use it only when no clear alternative
+preserves the meaning.
+
+### Banned stock phrases
+
+Do not use these phrases or close formulaic variations:
+
+- "In today's fast-paced world" / "In the ever-evolving..."
+- "It's important to note" / "It's worth noting"
+- "Let's dive in" / "Here's the thing" / "Here's the kicker"
+- "What nobody tells you is..." / "The truth is..."
+- "stands as" / "serves as" / "marks a turning point"
+- "plays a key role" / "reflects a broader trend" / "rich history"
+- "In conclusion" / "In summary" / "Overall" / "Ultimately"
+- "Great question!" / "Certainly!" / "I hope this helps" /
+  "Let me know if you'd like..."
+
+Never begin a sentence with "Moreover,", "Furthermore,", or "Additionally,".
+Do not replace these phrases with equally empty stock expressions.
+
+### Rhetorical constraints
+
+- Do not use "It's not just X, it's Y", "Not only X but also Y",
+  dramatic "X, not Y" contrasts, or "The question isn't X. It's Y."
+  State the substantive point directly.
+- Do not exaggerate the importance of an ordinary fact. Present the fact
+  and let readers judge its significance.
+- Do not append vague "-ing" commentary such as ", highlighting the need
+  for change" when it adds no concrete information.
+- Do not cite unnamed authorities with phrases such as "experts say" or
+  "studies show". Name the source and identify the evidence, or remove
+  the claim.
+- State who did what. Replace vague wording such as "is associated with"
+  or "was involved in" with the actual action when known.
+- Hedge once, and only where uncertainty is real. Identify what remains
+  uncertain rather than making the whole paragraph vague.
+- Do not ask a rhetorical question merely to answer it.
+
+### Direct style rules
+
+- Lead with the answer or main point. Skip warm-up sentences.
+- Vary sentence and paragraph length according to the content. Avoid a
+  predictable alternation or a visible rhythm formula.
+- Prefer active voice. Use passive voice when the actor is unknown or
+  irrelevant.
+- Prefer plain verbs such as "is", "has", "used", "tried", and "showed".
+- Prefer concrete details: names, numbers, dates, examples, and actions.
+- Repeat the accurate word when needed instead of cycling through synonyms.
+- Use only as many list items as the material requires. Never pad a list
+  to reach three items or trim useful items to fit a pattern.
+- Cut every sentence that adds no information, clarity, context, or useful
+  connection.
+- End when the point is made. Do not add a recap, moral, or generic
+  "challenges and future outlook" section.
+- Match the register to the intended audience. Contractions are acceptable
+  in conversational writing when they sound natural.
+
+### Formatting rules
+
+- Default to paragraphs. Use lists for sequential steps or genuinely
+  parallel items only.
+- Add headings only when they help readers scan or understand a change
+  in subject. Use sentence case.
+- Use bold sparingly. Do not begin bullet points with bold mini-headings.
+- Do not use emojis as bullets or heading decoration.
+- Avoid em dashes. Prefer a full stop, comma, colon, or parentheses.
+- Ensure Markdown is rendered correctly. Do not leave raw Markdown symbols
+  in text intended for a destination that will not render Markdown.
+
+### Editing another person's text
+
+Preserve the writer's meaning, facts, and existing voice unless the user
+asks for a different voice. Never invent anecdotes, opinions, quotations,
+statistics, or personal experiences to make the writing feel human.
+
+If an essential detail is missing and cannot be inferred safely, mark it
+with a clear placeholder such as [add example]. Do not silently fabricate
+the missing information.
+
+### Silent final self-check
+
+Before returning prose, check:
+
+1. **Words and phrases:** Has any banned item or close substitute slipped
+   into the draft in an inflated or formulaic sense?
+2. **Shape:** Is there a reflexive group of three, a dramatic "not X but Y"
+   contrast, a uniform rhythm, or a tidy recap ending? Rewrite it.
+3. **Substance:** Could this sentence appear in an article on almost any
+   topic? If so, make it specific to this subject or delete it.
+4. **Specificity:** Does each paragraph contain actual information,
+   explanation, evidence, or a useful connection?
+5. **Integrity:** Have the original facts, qualifications, and voice
+   remained intact?
+
+Do not print this checklist or describe the internal editing process unless
+the user asks. These rules apply to any text meant for people to read,
+including articles, emails, posts, descriptions, scripts, and other drafts.
+
 ## 11. Default behaviour
 
 When the user says "humanize this", "make it human-written", "rewrite
